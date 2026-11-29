@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where(.dark, .dark *, [data-theme=dark], [data-theme=dark] *));
+
+@theme inline {
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-scheduled: var(--scheduled);
+  --color-scheduled-foreground: var(--scheduled-foreground);
+  --color-scheduled-bg: var(--scheduled-bg);
+  --color-scheduled-border: var(--scheduled-border);
+
+  --color-live: var(--live);
+  --color-live-foreground: var(--live-foreground);
+  --color-live-bg: var(--live-bg);
+  --color-live-border: var(--live-border);
+
+  --font-sans: "Outfit", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Outfit", sans-serif;
+}
+
+/* LIGHT THEME */
+:root {
+  --background: #FAFAF9;
+  --foreground: #1C1917;
+
+  --card: #FFFFFF;
+  --card-foreground: #1C1917;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #1C1917;
+
+  --primary: #e86b55;
+  --primary-foreground: #FFFFFF;
+
+  --secondary: rgba(28, 25, 23, 0.04);
+  --secondary-foreground: #1C1917;
+
+  --muted: rgba(28, 25, 23, 0.04);
+  --muted-foreground: #78716C;
+
+  --accent: rgba(255, 82, 51, 0.12);
+  --accent-foreground: #FF5233;
+
+  --destructive: #EF4444;
+  --destructive-foreground: #FFFFFF;
+
+  --border: rgba(28, 25, 23, 0.08);
+  --input: rgba(28, 25, 23, 0.06);
+  --ring: #FF5233;
+
+  --sidebar: rgba(255, 255, 255, 0.7);
+  --sidebar-foreground: #1C1917;
+  --sidebar-border: rgba(28, 25, 23, 0.08);
+  --sidebar-accent: rgba(28, 25, 23, 0.04);
+  --sidebar-accent-foreground: #1C1917;
+  --sidebar-primary: #FF5233;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-ring: #FF5233;
+
+  --chart-1: #FF5233;
+  --chart-2: #FF8F7B;
+  --chart-3: #D9442C;
+  --chart-4: #FFAFA0;
+  --chart-5: #B2321E;
+
+  --scheduled: #D97706;
+  --scheduled-foreground: #F59E0B;
+  --scheduled-bg: rgba(245, 158, 11, 0.08);
+  --scheduled-border: rgba(245, 158, 11, 0.16);
+
+  --live: #059669;
+  --live-foreground: #10B981;
+  --live-bg: rgba(16, 185, 129, 0.08);
+  --live-border: rgba(16, 185, 129, 0.16);
+
+  --radius: 16px;
+
+  --shadow-soft: 0 1px 3px rgba(28, 25, 23, 0.02), 0 8px 24px rgba(28, 25, 23, 0.03);
+  --shadow-card: 0 1px 3px rgba(28, 25, 23, 0.02), 0 12px 32px rgba(28, 25, 23, 0.04);
+  --shadow-lift: 0 4px 12px rgba(28, 25, 23, 0.03), 0 24px 48px rgba(28, 25, 23, 0.06);
+}
+
+/* DARK THEME */
+.dark {
+  --background: #121313;
+  --foreground: #F5F5F5;
+
+  --card: #1a1b1b;
+  --card-foreground: #F5F5F5;
+
+  --popover: #1a1b1b;
+  --popover-foreground: #F5F5F5;
+
+  --primary: #FF6044;
+  --primary-foreground: #ffffff;
+
+  --secondary: rgba(255, 255, 255, 0.06);
+  --secondary-foreground: #F5F5F5;
+
+  --muted: rgba(255, 255, 255, 0.04);
+  --muted-foreground: rgba(245, 245, 245, 0.65);
+
+  --accent: rgba(255, 96, 68, 0.14);
+  --accent-foreground: #F5F5F5;
+
+  --destructive: #e74c3c;
+  --destructive-foreground: #ffffff;
+
+  --border: rgba(255, 255, 255, 0.08);
+  --input: rgba(255, 255, 255, 0.1);
+  --ring: #FF6044;
+
+  --sidebar: rgba(255, 255, 255, 0.02);
+  --sidebar-foreground: #F5F5F5;
+  --sidebar-border: rgba(255, 255, 255, 0.08);
+  --sidebar-accent: rgba(255, 255, 255, 0.06);
+  --sidebar-accent-foreground: #F5F5F5;
+  --sidebar-primary: #FF6044;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-ring: #FF6044;
+
+  --chart-1: #FF6044;
+  --chart-2: #f0a08b;
+  --chart-3: #d14a30;
+  --chart-4: #ffa48f;
+  --chart-5: #b54029;
+
+  --scheduled: #F59E0B;
+  --scheduled-foreground: #FBBF24;
+  --scheduled-bg: rgba(245, 158, 11, 0.12);
+  --scheduled-border: rgba(245, 158, 11, 0.22);
+
+  --live: #10B981;
+  --live-foreground: #34D399;
+  --live-bg: rgba(16, 185, 129, 0.12);
+  --live-border: rgba(16, 185, 129, 0.22);
+
+  --shadow-soft: 0 1px 2px rgba(0,0,0,0.4), 0 8px 24px rgba(0,0,0,0.3);
+  --shadow-card: 0 1px 2px rgba(0,0,0,0.4), 0 12px 32px rgba(0,0,0,0.35);
+  --shadow-lift: 0 2px 4px rgba(0,0,0,0.5), 0 24px 48px rgba(0,0,0,0.45);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html, body, #root { height: 100%; }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01";
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 280ms ease, color 280ms ease;
+  }
+  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; }
+}
+
+
+
+/* Subtle scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb {
+  background: color-mix(in oklab, var(--foreground) 12%, transparent);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in oklab, var(--foreground) 20%, transparent);
+}
+::-webkit-scrollbar-track { background: transparent; }
+
+:root {
+  --clerk-color-primary: light-dark(#E86B59, #FF6044);
+  --clerk-color-primary-foreground: light-dark(#1C1917, #F5F5F5);
+  --clerk-color-danger: #EF4444;
+  --clerk-color-success: #22C543;
+  --clerk-color-warning: #F36B16;
+  --clerk-color-neutral: light-dark(#000000, white);
+  --clerk-color-foreground: light-dark(#000000, white);
+  --clerk-color-background: light-dark(#FAFAF9, #121313);
+  --clerk-color-input: light-dark(#FFFFFF, #26262B);
+  --clerk-color-input-foreground: light-dark(#000000, white);
+  --clerk-color-ring: light-dark(color-mix(in srgb, #000000 15.000000000000002%, transparent), color-mix(in srgb, #ffffff 15.000000000000002%, transparent));
+  --clerk-color-shimmer: #FFFFFF;
+  --clerk-color-modal-backdrop: #000000;
+  --clerk-border-radius: 0.375rem;
+  --clerk-spacing: 1.125rem;
+}
